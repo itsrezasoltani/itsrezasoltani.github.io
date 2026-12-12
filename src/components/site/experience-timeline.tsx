@@ -22,11 +22,19 @@ function TimelineEntry({
 }: TimelineEntryProps) {
   const [expanded, setExpanded] = useState(defaultExpanded)
 
+  const toggle = () => setExpanded((v) => !v)
+
   return (
     <article id={`experience-${slug}`} className="timeline-entry scroll-mt-24">
       <span className="timeline-dot" aria-hidden />
       <div className="site-card p-6">
-        <div className="flex items-start justify-between gap-4">
+        <button
+          type="button"
+          onClick={toggle}
+          className="flex w-full items-start justify-between gap-4 rounded-md text-left outline-none transition-colors focus-visible:ring-2 focus-visible:ring-[var(--accent-primary)]/40"
+          aria-expanded={expanded}
+          aria-controls={`experience-${slug}-details`}
+        >
           <div className="flex-1">
             <p className="font-mono text-xs font-medium text-[var(--accent-primary)]">
               {period}
@@ -42,21 +50,21 @@ function TimelineEntry({
               {summary}
             </p>
           </div>
-          <button
-            type="button"
-            onClick={() => setExpanded((v) => !v)}
-            className="flex size-8 shrink-0 items-center justify-center rounded-md border border-[var(--border)] text-[var(--accent-primary)] transition-colors hover:border-[var(--accent-primary)] hover:bg-[rgba(34,197,94,0.08)]"
-            aria-expanded={expanded}
-            aria-label={expanded ? 'Collapse details' : 'Expand details'}
+          <span
+            className="flex size-8 shrink-0 items-center justify-center rounded-md border border-[var(--border)] text-[var(--accent-primary)] transition-colors"
+            aria-hidden
           >
             <Plus
               className={`size-4 transition-transform ${expanded ? 'rotate-45' : ''}`}
             />
-          </button>
-        </div>
+          </span>
+        </button>
 
         {expanded ? (
-          <div className="mt-4 border-t border-[var(--border)] pt-4">
+          <div
+            id={`experience-${slug}-details`}
+            className="mt-4 border-t border-[var(--border)] pt-4"
+          >
             <ul className="list-disc space-y-2 pl-5 text-sm text-[var(--text-muted)]">
               {highlights.map((highlight) => (
                 <li key={highlight}>{stripRichMarkers(highlight)}</li>
