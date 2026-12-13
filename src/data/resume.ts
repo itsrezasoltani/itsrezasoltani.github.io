@@ -84,7 +84,6 @@ export const resume = {
       "Kubernetes",
     ],
     aiTechTags: [
-      "Python",
       "LLM APIs",
       "LangChain",
       "OpenAI API",
