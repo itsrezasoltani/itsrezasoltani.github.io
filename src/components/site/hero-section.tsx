@@ -53,7 +53,7 @@ export function HeroSection() {
 
           <div className="mt-8 flex flex-wrap gap-3">
             <Button asChild className="gradient-btn rounded-lg px-6 py-2.5">
-              <a href="#projects">
+              <a href="#experience">
                 View My Work
                 <ArrowRight className="size-4" />
               </a>

@@ -3,7 +3,7 @@ import { AiSection } from '#/components/site/ai-section'
 import { ContactFooter } from '#/components/site/contact-footer'
 import { CustomCursor } from '#/components/site/custom-cursor'
 import { ExperienceTimeline } from '#/components/site/experience-timeline'
-import { FeaturedProjects } from '#/components/site/featured-projects'
+// import { FeaturedProjects } from '#/components/site/featured-projects'
 import { HeroSection } from '#/components/site/hero-section'
 import { InfrastructureBackground } from '#/components/site/infrastructure-background'
 import { OssSection } from '#/components/site/oss-section'
@@ -19,7 +19,7 @@ export function PortfolioPage() {
       <HeroSection />
       <AboutSection />
       <ExperienceTimeline />
-      <FeaturedProjects />
+      {/* <FeaturedProjects /> */}
       <AiSection />
       <TechStackGrid />
       <OssSection />

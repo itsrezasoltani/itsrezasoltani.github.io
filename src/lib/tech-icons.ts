@@ -120,6 +120,7 @@ const FALLBACK_MAP: Record<string, TechFallback> = {
   DDD: { type: 'lucide', icon: Layers, color: '#8b5cf6' },
   CQRS: { type: 'lucide', icon: Workflow, color: '#f59e0b' },
   Hexagonal: { type: 'lucide', icon: Box, color: '#10b981' },
+  'Clean Architecture': { type: 'lucide', icon: Layers, color: '#14b8a6' },
   Microservices: { type: 'lucide', icon: Blocks, color: '#3b82f6' },
   'Distributed Systems': { type: 'lucide', icon: Network, color: '#22c55e' },
   'Event-Driven': { type: 'lucide', icon: Zap, color: '#f59e0b' },
