@@ -55,14 +55,14 @@ export type AboutBadge = {
 export const resume = {
   name: "Reza Soltani",
   title:
-    "Software Engineer | Backend Specialist | Node.js & Distributed Systems",
+    "Senior Backend Engineer | Node.js, Go & Distributed Systems",
   contact: {
     email: "itsrezasoltani@gmail.com",
     linkedin: "https://linkedin.com/in/reza-soltani",
     github: "https://github.com/itsrezasoltani",
   },
   hero: {
-    label: "Backend Engineer",
+    label: "Senior Backend Engineer",
     headlineParts: [
       { text: "I design and build ", accent: false },
       { text: "scalable systems", accent: true },
@@ -71,7 +71,7 @@ export const resume = {
       { text: ".", accent: false },
     ],
     description:
-      "Building modern backend systems and AI-powered solutions that are scalable, reliable, and impactful.",
+      "Building reliable financial backends, event-driven microservices, and AI-ready platforms in Node.js and Go.",
     techTags: [
       "Node.js",
       "TypeScript",
@@ -109,10 +109,10 @@ export const resume = {
   featuredProjects: [
     {
       id: "saas-platform",
-      title: "Immutable Wallet Ledger & Payments Platform",
+      title: "Wallet Ledger & Payments Platform",
       description:
-        "Built the financials core for an insurance marketplace—immutable wallet ledger, multi-IPG checkout, and a reliable refund pipeline with idempotent settlement.",
-      technologies: ["NestJS", "PostgreSQL", "Kafka", "BullMQ", "Redis"],
+        "Built the financials core for an insurance marketplace—ledger-style wallet movements, multi-IPG checkout, and a reliable refund pipeline with idempotent settlement.",
+      technologies: ["NestJS", "PostgreSQL", "Kafka", "BullMQ", "Redis", "Golang"],
       experienceAnchor: "daal",
       icon: "layers",
     },
@@ -214,19 +214,29 @@ export const resume = {
     ] satisfies AiInterestTopic[],
   },
   summary:
-    "Highly skilled **Senior Software Engineer**, specializing in **backend** development and system architecture. Expertise in designing and implementing **scalable**, **maintainable**, and **high-performance** solutions using modern software engineering practices such as **Domain-Driven Design (DDD)**, **Hexagonal Architecture**, and Microservices. Proven track record in **optimizing system performance**, building seamless backend services, and implementing **CI/CD** pipelines. Experienced with technologies like Node.js, NestJS, PostgreSQL, RabbitMQ, Redis, React.js, Next.js, and more. Strong leadership capabilities, with experience mentoring junior developers, fostering cross-functional collaboration, and driving continuous learning across teams. Adept at solving complex technical challenges, ensuring system scalability, and enhancing software reliability.",
+    "**Senior Backend Engineer** focused on **financial systems**, **event-driven microservices**, and **platform reliability**. Designs money-path services with **DDD**, **Hexagonal Architecture**, **CQRS**, and Clean Architecture—wallets, checkout, payments, refunds, and notifications. Ships production backends in **Node.js**, **NestJS**, and **Go**, with **PostgreSQL**, **Kafka**, **BullMQ**, **Redis**, and **GitLab CI/CD**. Proven at hardening idempotent settlement, multi-IPG integrations, and NestJS E2E harnesses with Vitest and Testcontainers. Mentors engineers, improves architecture boundaries, and keeps distributed systems observable and deployable.",
   skills: {
-    backend: ["Node.js", "NestJS", "Express.js", "REST APIs", "WebSockets"],
+    backend: [
+      "Node.js",
+      "NestJS",
+      "Golang",
+      "chi",
+      "Express.js",
+      "REST APIs",
+      "WebSockets",
+    ],
     frontend: ["React.js", "Next.js", "Tanstack", "Tailwind CSS"],
-    databases: ["PostgreSQL", "MongoDB", "Redis"],
+    databases: ["PostgreSQL", "sqlc", "pgx", "MongoDB", "Redis"],
     architecture: [
       "Microservices",
       "Distributed Systems",
       "DDD",
+      "Hexagonal",
+      "Clean Architecture",
       "CQRS",
       "Event-Driven",
     ],
-    messaging: ["RabbitMQ", "Kafka", "BullMQ"],
+    messaging: ["Kafka", "BullMQ", "RabbitMQ"],
     devops: [
       "Docker",
       "Kubernetes",
@@ -240,11 +250,20 @@ export const resume = {
       "Unit Testing",
       "E2E Testing",
       "Vitest",
+      "Testcontainers",
       "API Security",
       "OAuth",
       "Keycloak",
     ],
-    programming: ["JavaScript", "TypeScript", "Golang", "Bash", "Linux", "Git"],
+    programming: [
+      "JavaScript",
+      "TypeScript",
+      "Golang",
+      "goose",
+      "Bash",
+      "Linux",
+      "Git",
+    ],
   },
   experience: [
     {
@@ -254,23 +273,23 @@ export const resume = {
       period: "Feb 2024 – Present",
       location: "Remote",
       summary:
-        "Own financials and notifications for Daal’s insurance platform—wallets, checkout, payments, and refunds—shaped with DDD, Hexagonal Architecture, CQRS, and clean boundaries.",
+        "Lead financials and notifications for Daal’s insurance platform—wallets, checkout, payments, refunds, and SMS delivery—using DDD, Hexagonal Architecture, and CQRS.",
       highlights: [
-        "Applied **DDD**, **Hexagonal Architecture**, **CQRS**, and **Clean Architecture** across financials and gateway domains, improving maintainability and scalability by **~50%**.",
-        "Rebuilt **wallet and balance** into an **immutable ledger** model so every credit, debit, and withdrawal is append-only and auditable, eliminating mutable-balance drift under concurrent traffic.",
-        "Delivered a domain-driven **refund engine** with staged processing, idempotent wallet settlement, and IPG verify retries—cutting failed/stuck refunds by **~70%** and making replay safe under retries.",
-        "Designed **customer checkout and invoice persistence** with polymorphic payments by subject type and subject id, enabling wallet top-ups, insurance invoices, and seller flows through one payment pipeline.",
-        "Integrated multiple Iranian **IPG adapters** (e.g. Mellat BehPardakht, ServatLend, Bale wallet) behind a shared gateway port, reducing new-gateway onboarding effort by **~60%**.",
-        "Rewrote the **notifications** service in **Go** using **hexagonal architecture**—Kafka ingest, transactional outbox, and SMS provider adapters—improving throughput and cutting delivery latency by **~40%**.",
-        "Enforced **idempotency keys** across credits, withdrawals, and refunds so duplicate webhooks and retries cannot double-post ledger entries.",
-        "Hardened money-path reliability with a **transactional outbox**, BullMQ work queues, and circuit breakers on IPG refunds—improving end-to-end payment/refund success under upstream failures.",
-        "Built a reusable **NestJS E2E testing harness** on **Vitest** and Testcontainers (Postgres/Redis/Kafka), then used it to cover wallet movements, refund verify/rollback, and checkout paths.",
+        "Applied **DDD**, **Hexagonal Architecture**, **CQRS**, and **Clean Architecture** across financials, gateway, and multi-tenant seller flows—clearer domain boundaries and more testable money-path services.",
+        "Hardened **wallet and balance** with a **ledger-style transaction journal** and **idempotency keys** on credits, withdrawals, and refunds—auditable movements that prevent double-posts under retries and concurrency.",
+        "Delivered a domain-driven **refund engine** with staged processing, IPG verify retries, **transactional outbox**, BullMQ work queues, and circuit breakers—cutting failed/stuck refunds by **~70%** and improving end-to-end payment/refund success.",
+        "Designed **customer checkout and invoice persistence** with polymorphic payments, plus multiple Iranian **IPG adapters** (e.g. Mellat BehPardakht, ServatLend, Bale wallet) behind a shared gateway port—unifying wallet top-ups, insurance invoices, and seller flows while cutting new-gateway onboarding by **~60%**.",
+        "Rewrote Daal’s **notifications** service in **Go** with **hexagonal architecture**—**chi**, **sqlc**/**goose**/Postgres, Kafka ingest, transactional outbox, and SMS provider adapters—for higher throughput and more predictable delivery under load.",
+        "Built a reusable **NestJS E2E testing harness** on **Vitest** and Testcontainers (Postgres/Redis/Kafka), covering wallet movements, refund verify/rollback, and checkout paths.",
       ],
       technologies: [
         "Node.js",
         "NestJS",
         "TypeScript",
         "Golang",
+        "chi",
+        "sqlc",
+        "goose",
         "DDD",
         "Hexagonal",
         "CQRS",
@@ -371,7 +390,7 @@ export const resume = {
       technologies: [
         "Node.js",
         "Express.js",
-        "PostgreSQL",
+        "MongoDB",
         "Docker",
         "Nginx",
         "Redis",
