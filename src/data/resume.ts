@@ -226,7 +226,7 @@ export const resume = {
       "WebSockets",
     ],
     frontend: ["React.js", "Next.js", "Tanstack", "Tailwind CSS"],
-    databases: ["PostgreSQL", "sqlc", "pgx", "MongoDB", "Redis"],
+    databases: ["PostgreSQL", "sqlc", "goose", "pgx", "MongoDB", "Redis"],
     architecture: [
       "Microservices",
       "Distributed Systems",
@@ -255,15 +255,7 @@ export const resume = {
       "OAuth",
       "Keycloak",
     ],
-    programming: [
-      "JavaScript",
-      "TypeScript",
-      "Golang",
-      "goose",
-      "Bash",
-      "Linux",
-      "Git",
-    ],
+    programming: ["JavaScript", "TypeScript", "Golang", "Bash", "Linux", "Git"],
   },
   experience: [
     {
@@ -279,7 +271,7 @@ export const resume = {
         "Hardened **wallet and balance** with a **ledger-style transaction journal** and **idempotency keys** on credits, withdrawals, and refunds—auditable movements that prevent double-posts under retries and concurrency.",
         "Delivered a domain-driven **refund engine** with staged processing, IPG verify retries, **transactional outbox**, BullMQ work queues, and circuit breakers—cutting failed/stuck refunds by **~70%** and improving end-to-end payment/refund success.",
         "Designed **customer checkout and invoice persistence** with polymorphic payments, plus multiple Iranian **IPG adapters** (e.g. Mellat BehPardakht, ServatLend, Bale wallet) behind a shared gateway port—unifying wallet top-ups, insurance invoices, and seller flows while cutting new-gateway onboarding by **~60%**.",
-        "Rewrote Daal’s **notifications** service in **Go** with **hexagonal architecture**—**chi**, **sqlc**/**goose**/Postgres, Kafka ingest, transactional outbox, and SMS provider adapters—for higher throughput and more predictable delivery under load.",
+        "Rewrote Daal’s **notifications** service in **Go** with **hexagonal architecture**—**chi**, **sqlc**, **goose** migrations, and Postgres, plus Kafka ingest, transactional outbox, and SMS provider adapters—for higher throughput and more predictable delivery under load.",
         "Built a reusable **NestJS E2E testing harness** on **Vitest** and Testcontainers (Postgres/Redis/Kafka), covering wallet movements, refund verify/rollback, and checkout paths.",
       ],
       technologies: [

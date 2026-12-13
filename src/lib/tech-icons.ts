@@ -131,7 +131,7 @@ const FALLBACK_MAP: Record<string, TechFallback> = {
   BullMQ: { type: 'lucide', icon: Workflow, color: '#ef4444' },
   chi: { type: 'lucide', icon: Server, color: '#00ADD8' },
   sqlc: { type: 'lucide', icon: Database, color: '#336791' },
-  goose: { type: 'lucide', icon: GitBranch, color: '#22c55e' },
+  goose: { type: 'lucide', icon: Database, color: '#22c55e' },
   pgx: { type: 'lucide', icon: Database, color: '#336791' },
   'API Security': { type: 'lucide', icon: Shield, color: '#ef4444' },
   Caching: { type: 'lucide', icon: Database, color: '#ef4444' },
