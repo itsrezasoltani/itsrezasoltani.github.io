@@ -55,14 +55,14 @@ export type AboutBadge = {
 export const resume = {
   name: "Reza Soltani",
   title:
-    "Senior Backend Engineer | Node.js, Go & Distributed Systems",
+    "Senior Software Engineer | Node.js, Go & Distributed Systems",
   contact: {
     email: "itsrezasoltani@gmail.com",
     linkedin: "https://linkedin.com/in/reza-soltani",
     github: "https://github.com/itsrezasoltani",
   },
   hero: {
-    label: "Senior Backend Engineer",
+    label: "Senior Software Engineer",
     headlineParts: [
       { text: "I design and build ", accent: false },
       { text: "scalable systems", accent: true },
@@ -213,7 +213,7 @@ export const resume = {
     ] satisfies AiInterestTopic[],
   },
   summary:
-    "**Senior Backend Engineer** focused on **financial systems**, **event-driven microservices**, and **platform reliability**. Designs money-path services with **DDD**, **Hexagonal Architecture**, **CQRS**, and Clean Architecture—wallets, checkout, payments, refunds, and notifications. Ships production backends in **Node.js**, **NestJS**, and **Go**, with **PostgreSQL**, **Kafka**, **BullMQ**, **Redis**, and **GitLab CI/CD**. Proven at hardening idempotent settlement, multi-IPG integrations, and NestJS E2E harnesses with Vitest and Testcontainers. Mentors engineers, improves architecture boundaries, and keeps distributed systems observable and deployable.",
+    "**Senior Software Engineer** focused on **financial systems**, **event-driven microservices**, and **platform reliability**. Designs money-path services with **DDD**, **Hexagonal Architecture**, **CQRS**, and Clean Architecture—wallets, checkout, payments, refunds, and notifications. Ships production backends in **Node.js**, **NestJS**, and **Go**, with **PostgreSQL**, **Kafka**, **BullMQ**, **Redis**, and **GitLab CI/CD**. Proven at hardening idempotent settlement, multi-IPG integrations, and NestJS E2E harnesses with Vitest and Testcontainers. Mentors engineers, improves architecture boundaries, and keeps distributed systems observable and deployable.",
   skills: {
     backend: [
       "Node.js",
@@ -260,39 +260,33 @@ export const resume = {
     {
       slug: "daal",
       company: "Daal",
-      role: "Senior Backend Engineer",
+      role: "Senior Software Engineer",
       period: "Feb 2024 – Present",
       location: "Remote",
       summary:
-        "Lead financials and notifications for Daal’s insurance platform—wallets, checkout, payments, refunds, and SMS delivery—using DDD, Hexagonal Architecture, and CQRS.",
+        "Financials and notifications—wallets, checkout, payments, refunds, SMS.",
       highlights: [
-        "Applied **DDD**, **Hexagonal Architecture**, **CQRS**, and **Clean Architecture** across financials, gateway, and multi-tenant seller flows—clearer domain boundaries and more testable money-path services.",
-        "Hardened **wallet and balance** with a **ledger-style transaction journal** and **idempotency keys** on credits, withdrawals, and refunds—auditable movements that prevent double-posts under retries and concurrency.",
-        "Delivered a domain-driven **refund engine** with staged processing, IPG verify retries, **transactional outbox**, BullMQ work queues, and circuit breakers—cutting failed/stuck refunds by **~70%** and improving end-to-end payment/refund success.",
-        "Designed **customer checkout and invoice persistence** with polymorphic payments, plus multiple Iranian **IPG adapters** (e.g. Mellat BehPardakht, ServatLend, Bale wallet) behind a shared gateway port—unifying wallet top-ups, insurance invoices, and seller flows while cutting new-gateway onboarding by **~60%**.",
-        "Rewrote Daal’s **notifications** service in **Go** with **hexagonal architecture**—**chi**, **sqlc**, **goose** migrations, and Postgres, plus Kafka ingest, transactional outbox, and SMS provider adapters—for higher throughput and more predictable delivery under load.",
-        "Built a reusable **NestJS E2E testing harness** on **Vitest** and Testcontainers (Postgres/Redis/Kafka), covering wallet movements, refund verify/rollback, and checkout paths.",
+        "**DDD** / **Hexagonal** / **CQRS** across financials, gateway, and multi-tenant sellers.",
+        "**Wallets**: ledger-style journal + **idempotency**—no double-posts under retries.",
+        "**Refund engine** (outbox, backoff retries)—failed/stuck refunds down nearly **100%**.",
+        "Checkout/invoices + shared **IPG** adapters—**~60%** faster gateway onboarding.",
+        "**Go** notifications rewrite after Nest SMS load issues.",
+        "**Vitest**/Testcontainers E2E for money paths.",
       ],
       technologies: [
         "Node.js",
         "NestJS",
-        "TypeScript",
         "Golang",
-        "chi",
         "sqlc",
-        "goose",
         "DDD",
         "Hexagonal",
         "CQRS",
-        "Clean Architecture",
         "PostgreSQL",
-        "Prisma",
         "Kafka",
         "BullMQ",
-        "Redis",
         "Docker",
-        "GitLab CI/CD",
         "Vitest",
+        "Testcontainers",
       ],
     },
     {
@@ -301,15 +295,13 @@ export const resume = {
       role: "Software Engineer",
       period: "Jan 2023 – Feb 2024",
       location: "Remote",
-      summary:
-        "Built identity integrations with Keycloak/OIDC and contributed to Solid Data Modules for interoperable RDF data.",
+      summary: "Identity integrations and Solid Pod data modules.",
       highlights: [
-        "Contributed to the **Solid Data Modules** project — modular JS/TS libraries for reading and writing Solid Pod data, enabling interoperability between RDF data formats.",
-        "Integrated **LDAP**, **OIDC**, and **Keycloak** for scalable authentication across multiple ownCloud instances.",
-        "Developed **SCIM REST API** endpoints with **100% unit test coverage**, improving maintainability.",
-        "Introduced a **monorepo setup with Turborepo**, reducing build times by **40%**.",
-        "Automated API documentation processes for improved developer experience.",
-        "Automated **TLS and reverse proxy** setups, cutting deployment time by 80%.",
+        "**Solid Data Modules**—JS/TS libraries for Solid Pod RDF read/write.",
+        "**Keycloak** / **OIDC** / **LDAP** auth across multiple ownCloud instances.",
+        "**SCIM REST API** endpoints with **100%** unit test coverage.",
+        "**Turborepo** monorepo—build times down **~40%**.",
+        "Automated **TLS** / reverse proxy setups—deploy time down **~80%**.",
       ],
       technologies: ["Node.js", "TypeScript", "Nginx", "Docker", "Keycloak"],
     },
@@ -319,14 +311,13 @@ export const resume = {
       role: "Software Engineer",
       period: "Feb 2021 – Feb 2023",
       location: "Remote",
-      summary:
-        "Built OMS trading platform features with Hexagonal Architecture, Docker/Kubernetes deployments, and team mentorship.",
+      summary: "OMS trading platform, Hexagonal Architecture, K8s deployments.",
       highlights: [
-        "Introduced and applied **Hexagonal Architecture** principles to establish clean boundaries between domains, resulting in more maintainable and testable services.",
-        "Containerized applications and standardized deployment processes using **Docker** and **Kubernetes**, reducing release friction and improving operational consistency.",
-        "Provided mentorship through code reviews and architectural guidance, helping elevate code quality and technical decision-making within the team.",
-        "Built core features for both the **OMS trading platform** and internal **Admin Dashboard**, focusing on performance, usability, and long-term maintainability.",
-        "Developed modular and reusable frontend components using **React**, **Next.js**, **TypeScript**, and enforced consistent state management patterns using **TanStack Query** and Recoil.",
+        "**Hexagonal Architecture**—clean domain boundaries, more testable services.",
+        "**Docker** / **Kubernetes**—standardized deploys, less release friction.",
+        "**OMS** + **Admin Dashboard**—core trading and ops features.",
+        "**React** / **Next.js** / **TanStack Query**—reusable UI and state patterns.",
+        "Mentorship via reviews and architecture guidance.",
       ],
       technologies: [
         "Node.js",
@@ -344,14 +335,13 @@ export const resume = {
       role: "Backend Developer",
       period: "Jun 2020 – Jan 2021",
       location: "Remote",
-      summary:
-        "Architected NestJS microservices with RabbitMQ messaging, Redis caching, and GitLab CI/CD pipelines.",
+      summary: "NestJS microservices, RabbitMQ, Redis, GitLab CI/CD.",
       highlights: [
-        "Architected **scalable** microservices with **NestJS**, supporting high-concurrency operations.",
-        "Optimized inter-service communication using **RabbitMQ**, reducing latency by **30%**.",
-        "Deployed **CI/CD pipelines** on GitLab, automating builds, tests, and deployments.",
-        "Integrated **Redis caching** for real-time data processing, improving responsiveness by **50%**.",
-        "Enhanced observability with **logging & monitoring** solutions (Winston, ELK Stack).",
+        "**NestJS** microservices for high-concurrency workloads.",
+        "**RabbitMQ** messaging—inter-service latency down **~30%**.",
+        "**GitLab CI/CD**—automated build, test, deploy.",
+        "**Redis** caching—responsiveness up **~50%**.",
+        "**Winston** / **ELK**—logging and monitoring.",
       ],
       technologies: [
         "Node.js",
@@ -369,14 +359,12 @@ export const resume = {
       role: "Backend Developer",
       period: "Jan 2019 – May 2020",
       location: "Remote",
-      summary:
-        "Built RESTful APIs for 5+ applications with RBAC, MongoDB optimization, and Docker containerization.",
+      summary: "REST APIs, RBAC, MongoDB, Docker.",
       highlights: [
-        "Built and deployed scalable **RESTful APIs** with Node.js & Express.js for 5+ applications.",
-        "Improved backend performance by 40% through database indexing in MongoDB.",
-        "Designed a **role-based access control (RBAC)** system for secure user management.",
-        "Containerized applications using **Docker**, ensuring consistency across environments.",
-        "Delivered backend features in **Agile sprints**, ensuring on-time releases.",
+        "**REST APIs** (Node.js / Express)—5+ applications.",
+        "**MongoDB** indexing—backend performance up **~40%**.",
+        "**RBAC** for secure user management.",
+        "**Docker**—consistent environments across deploys.",
       ],
       technologies: [
         "Node.js",
@@ -394,14 +382,12 @@ export const resume = {
       role: "Software Developer",
       period: "Jan 2017 – Dec 2018",
       location: "Remote",
-      summary:
-        "Delivered backend features for e-commerce platforms, custom APIs, and full-stack client solutions.",
+      summary: "E-commerce backends, WordPress, full-stack client work.",
       highlights: [
-        "Developed and maintained backend features for multiple **e-commerce platforms**, including custom APIs, payment integrations, and order processing workflows.",
-        "Built **custom WordPress plugins** and optimized existing ones to improve performance, security, and maintainability.",
-        "Designed reusable backend modules in Node.js and PHP, establishing early patterns in modular and layered architecture.",
-        "Collaborated with clients to deliver full-stack solutions, including dashboards, admin panels, and automation tools.",
-        "Gained practical experience in system design, API development, Git workflows, and production deployments — forming the foundation for later work in distributed systems and microservices.",
+        "**E-commerce** backends—APIs, payments, order flows.",
+        "**WordPress** plugins—performance and security hardening.",
+        "**Node.js** / **PHP** modules—early layered architecture patterns.",
+        "Client dashboards, admin panels, and automation tools.",
       ],
       technologies: [
         "Node.js",
